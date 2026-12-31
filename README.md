@@ -1,6 +1,12 @@
+> [!WARNING]
+> **이 패키지는 더 이상 관리되지 않습니다.**
+> 기존 버전은 계속 설치할 수 있지만, 버그 수정과 보안 업데이트는 제공하지 않습니다.
+> 새 프로젝트에서는 [react-kakao-maps-sdk](https://github.com/JaeSeoKim/react-kakao-maps-sdk) 사용을 권장합니다.
+> 컴포넌트 API가 다르므로 옮길 때 코드 수정이 필요합니다.
+
 # tenel-react-kakao-map
 
-[스토리북](https://inceptionjh.github.io/tenel-react-kakao-map/) | [깃허브](https://github.com/inceptionJh/tenel-react-kakao-map) | [버그 리포트](https://github.com/inceptionJh/tenel-react-kakao-map/issues)
+[스토리북](https://jaejae-json.github.io/tenel-react-kakao-map/) | [깃허브](https://github.com/inceptionJh/tenel-react-kakao-map) | [버그 리포트](https://github.com/inceptionJh/tenel-react-kakao-map/issues)
 
 # Installation
 ```
